@@ -4,20 +4,32 @@
 
 I’m a Junior Fullstack Developer focused on building modern, responsive, and user-friendly web applications. I enjoy solving problems, learning new technologies, and understanding both the technical and user side of a product.
 
-I have experience working with **JavaScript, TypeScript, React, Next.js, Node.js, REST APIs, and Git**. During educational team projects, I also took on the role of **Team Lead**, coordinating tasks, communicating with team members, and helping the team deliver the final product.
+I've worked on different kinds of projects, including educational platforms, travel applications, landing pages, and portfolio websites. I like experimenting with new technologies and creating interactive experiences — for example, using Matter.js to bring physics-based animations to life.
 
 ### 🧰 Tech Stack
 
 **Frontend:**
-JavaScript | TypeScript | React | Next.js | HTML5 | CSS3 |
+JavaScript | TypeScript | React | Next.js | HTML5 | CSS3
 
 **Backend & Data:**
-Node.js | REST API |
+Node.js | Express.js | REST APIs | MongoDB
+
+**Libraries & State Management:**
+TanStack Query (React Query) | Zustand | Matter.js
 
 **Tools:**
-Git | GitHub | React Query | Vite | Webpack | Vercel
+Git | GitHub | Vite | Webpack | Vercel
 
 ### 💻 Featured Projects
+
+🔹 **[Portfolio Tetiana Shudria](https://github.com/Yulia2123/tetiana-shudria-portfolio)**
+A responsive portfolio landing page built with Next.js and React. Uses Matter.js to create interactive physics-based animations for skill tags, adding dynamic motion to the interface. Styled with CSS Modules.
+
+🔹 **[Nature's Wonders](https://github.com/Yulia2123/tandem-front)**
+A travel and community platform where users can share travel stories, explore destinations, discover other travellers and save interesting articles. Developed the website's main pages and visual layouts, implemented registration, login and logout functionality, and connected the frontend to the backend API.
+
+🔹 **[nmt.in.ua](https://github.com/tony-kobs/nmt.in.ua)**
+A web platform for NMT exam preparation, built with Next.js, TypeScript, and MySQL. The project includes user authentication, topic-based tests, an NMT simulator, session history, progress results, and personalized study recommendations..
 
 🔹 **[Paw Hut](https://github.com/Yulia2123/prime-force)**
 Team project focused on building a modern web application. Worked as a **Team Lead**, coordinating the team, distributing tasks, and contributing to the development of the project.
@@ -25,8 +37,6 @@ Team project focused on building a modern web application. Worked as a **Team Le
 🔹 **[Yoga Bloom](https://github.com/Yulia2123/it-forge)**
 Collaborative educational project developed as part of a team. Focused on frontend development, responsive design, and working with modern web technologies.
 
-🔹 **[nmt.in.ua](https://github.com/tony-kobs/nmt.in.ua)**
-A web platform for NMT exam preparation, built with Next.js, TypeScript, and MySQL. The project includes user authentication, topic-based tests, an NMT simulator, session history, progress results, and personalized study recommendations..
 
 ### 🗣️ Languages
 
@@ -36,9 +46,9 @@ A web platform for NMT exam preparation, built with Next.js, TypeScript, and MyS
 ### 📫 How to reach me
 
 [LinkedIn](https://www.linkedin.com/in/yuliana-snahustenko-0339b0389?utm_source=share_via&utm_content=profile&utm_medium=member_android) | [Telegram](https://t.me/Akanekii) |
-[Email](carasyulia@gmail.com) 
+[Email](carasyulia@gmail.com) |
+[Portfolio](https://yulna-portfolio-git-main-hw-2.vercel.app/) 
 
 ---
 
-✨ **Always learning, building, and improving.**
 
